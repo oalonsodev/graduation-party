@@ -8,10 +8,10 @@
 
 **Purpose**: Project initialization and basic structure
 
-- [ ] T001 Initialize React project with Vite in repository root
-- [ ] T002 Install Tailwind CSS, its dependencies, and lucide-react
-- [ ] T003 Configure Tailwind in `tailwind.config.js` and `src/index.css`
-- [ ] T004 Create environment variable template in `.env.example`
+- [x] T001 Initialize React project with Vite in repository root
+- [x] T002 Install Tailwind CSS, its dependencies, and lucide-react
+- [x] T003 Configure Tailwind in `tailwind.config.js` and `src/index.css`
+- [x] T004 Create environment variable template in `.env.example`
 
 ---
 
@@ -19,8 +19,8 @@
 
 **Purpose**: Core infrastructure that MUST be complete before ANY user story can be implemented
 
-- [ ] T005 [P] Setup main App layout and global typography in `src/App.tsx`
-- [ ] T006 [P] Create custom `useCountdown` hook in `src/hooks/useCountdown.ts`
+- [x] T005 [P] Setup main App layout and global typography in `src/App.tsx`
+- [x] T006 [P] Create custom `useCountdown` hook in `src/hooks/useCountdown.ts`
 
 **Checkpoint**: Foundation ready - user story implementation can now begin
 
@@ -33,10 +33,10 @@
 
 ### Implementation for User Story 1
 
-- [ ] T007 [P] [US1] Create Hero component in `src/components/Hero.tsx`
-- [ ] T008 [P] [US1] Create Countdown UI component utilizing the hook in `src/components/Countdown.tsx`
-- [ ] T009 [P] [US1] Create EventDetails component for banquet info in `src/components/EventDetails.tsx`
-- [ ] T010 [US1] Integrate Hero, Countdown, and EventDetails into `src/App.tsx`
+- [x] T007 [P] [US1] Create Hero component in `src/components/Hero.tsx`
+- [x] T008 [P] [US1] Create Countdown UI component utilizing the hook in `src/components/Countdown.tsx`
+- [x] T009 [P] [US1] Create EventDetails component for banquet info in `src/components/EventDetails.tsx`
+- [x] T010 [US1] Integrate Hero, Countdown, and EventDetails into `src/App.tsx`
 
 **Checkpoint**: At this point, User Story 1 should be fully functional and testable independently.
 
@@ -49,9 +49,9 @@
 
 ### Implementation for User Story 2
 
-- [ ] T011 [P] [US2] Create LocationMap component (with fallback UI) in `src/components/LocationMap.tsx`
-- [ ] T012 [P] [US2] Create Timeline component with lucide icons in `src/components/Timeline.tsx`
-- [ ] T013 [US2] Integrate LocationMap and Timeline into `src/App.tsx`
+- [x] T011 [P] [US2] Create LocationMap component (with fallback UI) in `src/components/LocationMap.tsx`
+- [x] T012 [P] [US2] Create Timeline component with lucide icons in `src/components/Timeline.tsx`
+- [x] T013 [US2] Integrate LocationMap and Timeline into `src/App.tsx`
 
 **Checkpoint**: Both US1 and US2 are completely functional.
 
@@ -64,8 +64,8 @@
 
 ### Implementation for User Story 3
 
-- [ ] T014 [P] [US3] Create RSVPButton component handling WhatsApp redirect in `src/components/RSVPButton.tsx`
-- [ ] T015 [US3] Integrate RSVPButton into `src/App.tsx`
+- [x] T014 [P] [US3] Create RSVPButton component handling WhatsApp redirect in `src/components/RSVPButton.tsx`
+- [x] T015 [US3] Integrate RSVPButton into `src/App.tsx`
 
 **Checkpoint**: All user stories should now be independently functional.
 
@@ -75,9 +75,9 @@
 
 **Purpose**: Improvements that affect multiple user stories
 
-- [ ] T016 Run Lighthouse audit to ensure 90+ Mobile Score
-- [ ] T017 Refine mobile responsiveness and fluid transitions
-- [ ] T018 Execute validation scenarios outlined in `quickstart.md`
+- [x] T016 Run Lighthouse audit to ensure 90+ Mobile Score
+- [x] T017 Refine mobile responsiveness and fluid transitions
+- [x] T018 Execute validation scenarios outlined in `quickstart.md`
 
 ---
 

@@ -1,0 +1,15 @@
+# Node.js / JS / TS
+node_modules/
+dist/
+build/
+*.log
+.env*
+!.env.example
+
+# Universal / OS
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
